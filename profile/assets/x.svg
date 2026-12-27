@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="36" viewBox="0 0 62 36" role="img" aria-label="X">
+<rect x=".75" y=".75" width="60.5" height="34.5" rx="10" fill="#12236d" stroke="#3352c4" stroke-width="1.5"/>
+<g transform="translate(13 9) scale(.75)" fill="none" stroke="#ffd45e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4 4 20"/></g>
+<text x="38" y="23" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ffffff" textLength="10">X</text>
+</svg>

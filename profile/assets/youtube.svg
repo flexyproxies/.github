@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" role="img" aria-label="YouTube">
+<rect x=".75" y=".75" width="106.5" height="34.5" rx="10" fill="#12236d" stroke="#3352c4" stroke-width="1.5"/>
+<g transform="translate(13 9) scale(.75)" fill="none" stroke="#ffd45e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/></g>
+<text x="38" y="23" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ffffff" textLength="56">YouTube</text>
+</svg>
